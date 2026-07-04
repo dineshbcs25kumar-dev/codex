@@ -1,0 +1,2 @@
+#!/bin/bash
+sapcontrol -nr 00 -function GetSystemInstanceList

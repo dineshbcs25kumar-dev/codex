@@ -1,0 +1,2 @@
+#!/bin/bash
+/usr/sap/hostctrl/exe/saphostexec -status
