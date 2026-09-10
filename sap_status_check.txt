@@ -1,5 +1,0 @@
-#!/bin/bash
-echo "===== SAP System Status ====="
-hostname
-ps -ef | grep disp+work | grep -v grep
-free -h
